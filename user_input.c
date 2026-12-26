@@ -6,5 +6,5 @@ int main()
     scanf("%d", &a);
     printf("the nummber is :%d", a);
     
-    retrun 0;
+    return 0;
 }
