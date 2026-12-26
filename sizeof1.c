@@ -8,7 +8,7 @@ int main()
 
     printf("int : %d\n", sizeof(a));
     printf("char : %d\n", sizeof(grade));
-    printf("double :%d\n", siezeof(salary));
+    printf("double :%d\n", sizeof(salary));
     printf("float : %d\n", sizeof(price));
 
     return 0;
